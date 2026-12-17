@@ -2,8 +2,6 @@
 
 Base de datos relacional en **SQL Server** para gestionar el inventario, los proveedores, los clientes, los empleados y las ventas de una tienda de conveniencia tipo Tambo.
 
-Proyecto del curso **Base de Datos** · Universidad Tecnológica del Perú (UTP) · Ciclo IV · Lima, noviembre de 2023.
-
 ## 🎯 Objetivos
 
 - Almacenar el inventario de productos, las ventas y los datos de clientes.
@@ -269,10 +267,8 @@ Dentro del script están los comandos `BACKUP DATABASE` y `RESTORE DATABASE`. Pa
 ```
 ├── BD_TAMBO.sql     # script completo de la base de datos
 ├── README.md
-└── docs/            # documentación del proyecto (PDF)
 ```
 
 ## 👤 Autor
 
 **Sebastian Matias Palacios Valencia**
-Ingeniería de Software / Sistemas e Informática · Universidad Tecnológica del Perú
